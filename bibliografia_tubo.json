@@ -1,0 +1,2662 @@
+[
+	{
+		"id": "http://zotero.org/users/17143794/items/R4HD8QRJ",
+		"type": "article-journal",
+		"abstract": "The shape of depth-limited breaking-wave overturns is important for turbulence injection, bubble entrainment and sediment suspension. Overturning wave shape depends on a nonlinearity parameter$H/h$, where$H$is the wave height, and$h$is the water depth. Cross-shore wind direction (offshore/onshore) and magnitude affect laboratory shoaling wave shape and breakpoint location$X_{{bp}}$, but wind effects on overturning wave shape are largely unstudied. We perform field-scale experiments at the Surf Ranch wave basin with fixed bathymetry and$\\approx 2.25$m shoaling solitons with small height variations propagating at$C=6.7\\ \\mathrm {m}\\ \\mathrm {s}^{-1}$. Observed non-dimensional cross-wave wind$U_w$was onshore and offshore, varying realistically ($-1.2 < U_{w}/C < 0.7$). Georectified images, a wave staff, and lidar are used to estimate$X_{{bp}}$,$H/h$, overturn area$A$and aspect ratio for 22 waves. The non-dimensionalized$X_{{bp}}$was inversely related to$U_{w}/C$. The non-dimensional overturn area and aspect ratio also were inversely related to$U_{w}/C$, with smaller and narrower overturns for increasing onshore wind. No overturning shape dependence on the weakly varying$H/h$was seen. The overturning shape variation was as large as prior laboratory experiments with strong$H/h$variations without wind. An idealized potential air flow simulation on steep shoaling soliton shape has strong surface pressure variations, potentially inducing overturning shape changes. Through wave-overturning impacts on turbulence and sediment suspension, coastal wind variations could be relevant for near-shore morphology.",
+		"container-title": "Journal of Fluid Mechanics",
+		"DOI": "10.1017/jfm.2023.40",
+		"ISSN": "0022-1120, 1469-7645",
+		"journalAbbreviation": "J. Fluid Mech.",
+		"language": "en",
+		"license": "http://creativecommons.org/licenses/by/4.0/",
+		"publisher": "Cambridge University Press (CUP)",
+		"source": "Crossref",
+		"title": "Cross-shore wind-induced changes to field-scale overturning wave shape",
+		"URL": "https://www.cambridge.org/core/product/identifier/S002211202300040X/type/journal_article",
+		"volume": "958",
+		"author": [
+			{
+				"family": "Feddersen",
+				"given": "Falk"
+			},
+			{
+				"family": "Fincham",
+				"given": "Adam M."
+			},
+			{
+				"family": "Brodie",
+				"given": "Katherine L."
+			},
+			{
+				"family": "Young",
+				"given": "Adam P."
+			},
+			{
+				"family": "Spydell",
+				"given": "M.S."
+			},
+			{
+				"family": "Grimes",
+				"given": "Derek J."
+			},
+			{
+				"family": "Pieszka",
+				"given": "Michal"
+			},
+			{
+				"family": "Hanson",
+				"given": "Kentaro"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					8
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2023",
+					3,
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/9T49SNY2",
+		"type": "article-journal",
+		"abstract": "This paper presents results from an experiment designed to improve the understanding of the relationship between extreme breaking waves and their mechanical loading on heritage offshore lighthouses. The experiment, conducted at La Jument, an iconic French offshore lighthouse, featured several records of wave, current and structure accelerations acquired during severe storm conditions, with individual waves as high as 24 m. Data analysis focuses on a storm event marked by a strong peak in the horizontal accelerations measured inside La Jument. Thanks to stereo-video wave measurements synchronized to the acceleration record we were able to identify and describe the breaking wave responsible for this intense loading. Our observations suggest that this giant wave (19 m high) had a crest elevation high enough to directly hit the lighthouse tower, above the substructure. This paper reveals the potential for conducting ambitious field experiments from offshore lighthouses in order to collect valuable storm waves and wave loading observations. This offers a possible second service life for these heritage structures as            in situ            laboratories dedicated to the study of the coastal hydrodynamics and its interaction with marine structures.                    This article is part of the theme issue ‘Environmental loading of heritage structures’.",
+		"container-title": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+		"DOI": "10.1098/rsta.2019.0008",
+		"ISSN": "1364-503X, 1471-2962",
+		"issue": "2155",
+		"journalAbbreviation": "Phil. Trans. R. Soc. A.",
+		"language": "en",
+		"license": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/",
+		"page": "20190008",
+		"publisher": "The Royal Society",
+		"source": "Crossref",
+		"title": "La Jument lighthouse: a real-scale laboratory for the study of giant waves and their loading on marine structures",
+		"title-short": "La Jument lighthouse",
+		"URL": "https://royalsocietypublishing.org/doi/10.1098/rsta.2019.0008",
+		"volume": "377",
+		"author": [
+			{
+				"family": "Filipot",
+				"given": "J.-F."
+			},
+			{
+				"family": "Guimaraes",
+				"given": "P."
+			},
+			{
+				"family": "Leckler",
+				"given": "F."
+			},
+			{
+				"family": "Hortsmann",
+				"given": "J."
+			},
+			{
+				"family": "Carrasco",
+				"given": "R."
+			},
+			{
+				"family": "Leroy",
+				"given": "E."
+			},
+			{
+				"family": "Fady",
+				"given": "N."
+			},
+			{
+				"family": "Accensi",
+				"given": "M."
+			},
+			{
+				"family": "Prevosto",
+				"given": "M."
+			},
+			{
+				"family": "Duarte",
+				"given": "R."
+			},
+			{
+				"family": "Roeber",
+				"given": "V."
+			},
+			{
+				"family": "Benetazzo",
+				"given": "A."
+			},
+			{
+				"family": "Raoult",
+				"given": "C."
+			},
+			{
+				"family": "Franzetti",
+				"given": "M."
+			},
+			{
+				"family": "Varing",
+				"given": "A."
+			},
+			{
+				"family": "Le Dantec",
+				"given": "N."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2019",
+					10,
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/R7K7UL39",
+		"type": "article-journal",
+		"abstract": "Most existing and planned offshore wind turbines (OWTs) are located in shallow water where the possibility of breaking waves impacting the structure may inﬂuence design. Breaking waves and their associated impact loads are challenging to model because the breaking process is a strongly non-linear phenomenon with signiﬁcant statistical scattering. Given the challenges and uncertainty in modeling breaking waves, there is a need for comparing existing models with simultaneous environmental and structural measurements taken from utility-scale OWTs exposed to breaking waves. Overall, such measurements are lacking; however, one exception is the Offshore Wind Turbines at Exposed Sites project, which recorded sea state conditions and associated structural loads for a 2.0 MW OWT supported by a monopile and located at the Blyth wind farm off the coast of England. Measurements were recorded over a 17 month campaign between 2001 and 2003, a period that included a storm that exposed the instrumented OWT to dozens of breaking waves. This paper uses the measurements from this campaign to categorize and identify breaking waves and quantify the variability of their impact loads. For this particular site and turbine, the distribution of measured mudline moments due to breaking waves has a mean of 8.7 MN-m, a coefﬁcient of variation of 26% and a maximum of 14.9 MN-m. The accuracy of several breaking wave limits and impact force models is compared with the measurements, and the impact force models are shown to represent the measurements with varying accuracy and to be sensitive to modeling assumptions. Copyright © 2015 John Wiley & Sons, Ltd.",
+		"container-title": "Wind Energy",
+		"DOI": "10.1002/we.1833",
+		"ISSN": "1095-4244, 1099-1824",
+		"issue": "2",
+		"language": "en",
+		"license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+		"page": "301-312",
+		"publisher": "Wiley",
+		"source": "Crossref",
+		"title": "Variability of breaking wave characteristics and impact loads on offshore wind turbines supported by monopiles",
+		"URL": "https://onlinelibrary.wiley.com/doi/10.1002/we.1833",
+		"volume": "19",
+		"author": [
+			{
+				"family": "Hallowell",
+				"given": "S."
+			},
+			{
+				"family": "Myers",
+				"given": "A. T."
+			},
+			{
+				"family": "Arwade",
+				"given": "S. R."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2016",
+					2
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/3TFEX7X2",
+		"type": "article-journal",
+		"abstract": "Many engineered and natural coastal structures suffer frequent damage from wave impacts. Motivated by field observations of wave impacts on coastal cliffs, we undertake controlled physical experiments with synchronised measurements of wave properties and their impacts on a vertical structure representing a cliff. Laboratory experiments using focused wave groups show that, in the investigated scenarios, large impacts occur within a relatively narrow phase range (−30◦ to 35◦), covering ∼20% of the full phase range. Our irregular wave experiments indicate that ∼30% of waves break onto or near the cliff face, although not all these breaking waves result in large impacts. Irregular wave tests can produce large impacts due to amplitude modulation. In contrast, lacking this modulation, regular wave tests did not generate similarly large impacts. Reanalysis of field data using the same methodology confirms that intermediate values of wave heights at a given water depth (and intermediate values of water depths at a given wave height) produce the most breaking wave impacts and the highest ground motions. Additionally, we analyse the average shapes of large vibrations and the waves generating the associated impacts in both laboratory and field settings. The findings show that, on average, the offshore wave profiles are nearly identical for large impacts. However, the resulting ground motions still exhibit substantial variability in magnitude. These findings underscore the complexity of wave impacts on coastal cliffs and suggest that sea-level rise can shift impact regimes, potentially either exacerbating or mitigating subsequent coastal erosion.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2025.104794",
+		"ISSN": "0378-3839",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "104794",
+		"publisher": "Elsevier BV",
+		"source": "Crossref",
+		"title": "Wave impacts on vertical cliffs: Insights from laboratory experiments and field observations",
+		"title-short": "Wave impacts on vertical cliffs",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383925000997",
+		"volume": "201",
+		"author": [
+			{
+				"family": "Shen",
+				"given": "Yaxiong"
+			},
+			{
+				"family": "Whittaker",
+				"given": "Colin N."
+			},
+			{
+				"family": "Thompson",
+				"given": "Catriona F."
+			},
+			{
+				"family": "Raby",
+				"given": "Alison C."
+			},
+			{
+				"family": "Young",
+				"given": "Adam P."
+			},
+			{
+				"family": "Dickson",
+				"given": "Mark E."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/SJBIX6YQ",
+		"type": "article-journal",
+		"abstract": "Measurements of wave orbital velocity, near-bed turbulence levels, and sediment suspension were obtained under plunging and spilling breakers in the outer surf zone on the beach at Vejers, Denmark. For the same range of relative wave heights and indicators of wave nonlinearity, we observed signiﬁcantly larger suspended sediment concentrations and onshore-directed rates of suspended sediment transport under (long period) plunging breakers, compared to (short period) spilling breakers. This is consistent with the long-held understanding that, for a given beach slope, onshore transport and beach accretion are associated with longer-period waves and offshore transport and erosion are associated with shorter-period waves. An intra-wave analysis of hydrodynamics and sediment suspension revealed that the main reason for the larger suspended sediment transport rates under plunging waves was (i) larger time-averaged suspended sediment loads under plunging waves, and (ii) a larger difference in cumulated sediment load under the wave crest phase compared to the wave trough phase for plunging breakers. This latter difference was due to an earlier arrival at the seabed of higher levels of turbulent kinetic energy under plunging waves compared to spilling waves. Hence, both magnitude and timing within the wave cycle of turbulent kinetic energy production are important in a quantiﬁcation of sediment transport under breaking waves. For ensemble-averaged intense suspension events, contributing roughly 50% of the total sediment suspension during individual records, we found that instantaneous near-bed sediment load was linearly related to instantaneous levels of Froude-scaled turbulent kinetic energy.",
+		"container-title": "Journal of Geophysical Research: Earth Surface",
+		"DOI": "10.1029/2018jf004636",
+		"ISSN": "2169-9003, 2169-9011",
+		"issue": "11",
+		"journalAbbreviation": "JGR Earth Surface",
+		"language": "en",
+		"license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+		"page": "2844-2862",
+		"publisher": "American Geophysical Union (AGU)",
+		"source": "Crossref",
+		"title": "Field Observations of Turbulence, Sand Suspension, and Cross‐Shore Transport Under Spilling and Plunging Breakers",
+		"URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JF004636",
+		"volume": "123",
+		"author": [
+			{
+				"family": "Aagaard",
+				"given": "Troels"
+			},
+			{
+				"family": "Hughes",
+				"given": "Michael G."
+			},
+			{
+				"family": "Ruessink",
+				"given": "Gerben"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2018",
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/RWRASQ6V",
+		"type": "article-journal",
+		"abstract": "This paper describes detailed measurements and analysis of the time-varying distribution of void fractions in three different breaking waves under laboratory conditions. The measurements were made with highly sensitive optical fibre phase detection probes and document the rapid spatial and temporal evolutions of both the bubble plume generated beneath the free surface and the splashes above. Integral properties of the measured void fraction fields reveal a remarkable degree of similarity between characteristics of the two-phase flow in different breaker types as they evolve with time. Depending on the breaker type, the energy expended in entraining air and generating splash accounts for a minimum of between 6.5 and 14% of the total energy dissipated during wave breaking.",
+		"container-title": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+		"DOI": "10.1098/rspa.2007.1901",
+		"ISSN": "1364-5021, 1471-2946",
+		"issue": "2088",
+		"journalAbbreviation": "Proc. R. Soc. A.",
+		"language": "en",
+		"license": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/",
+		"page": "3151-3170",
+		"publisher": "The Royal Society",
+		"source": "Crossref",
+		"title": "Void fraction measurements in breaking waves",
+		"URL": "https://royalsocietypublishing.org/doi/10.1098/rspa.2007.1901",
+		"volume": "463",
+		"author": [
+			{
+				"family": "Blenkinsopp",
+				"given": "C.E"
+			},
+			{
+				"family": "Chaplin",
+				"given": "J.R"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2007",
+					12,
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/N57YR33V",
+		"type": "article-journal",
+		"abstract": "Detailed measurements are presented of velocities and turbulence under a large-scale regular plunging breaking wave in a wave ﬂume. Measurements were obtained at 12 cross-shore locations around a mobile medium-sand breaker bar. They focused particularly on the dynamics of the wave bottom boundary layer (WBL) and near-bed turbulent kinetic energy (TKE), measured with an Acoustic Concentration and Velocity Proﬁler (ACVP). The breaking process and outer ﬂow hydrodynamics are in agreement with previous laboratory and ﬁeld observations of plunging waves, including a strong undertow in the bar trough region. The WBL thickness matches with previous studies at locations offshore from the bar crest, but it increases near the breaking-wave plunge point. This relates possibly to breaking-induced TKE or to the diverging ﬂow at the shoreward slope of the bar. Outer ﬂow TKE is dominated by wave breaking and exhibits strong spatial variation with largest TKE above the breaker bar crest. Below the plunge point, breakinginduced turbulence invades the WBL during both crest and trough half cycle. This results in an increase in the time-averaged TKE in the WBL (with a factor 3) and an increase in peak onshore and offshore near-bed Reynolds stresses (with a factor 2) from shoaling to breaking region. A fraction of locally produced TKE is advected offshore over a distance of a few meters to shoaling locations during the wave trough phase, and travels back onshore during the crest half cycle. The results imply that breaking-induced turbulence, for large-scale conditions, may signiﬁcantly affect near-bed sediment transport processes.",
+		"container-title": "Journal of Geophysical Research: Oceans",
+		"DOI": "10.1002/2016jc011909",
+		"ISSN": "2169-9275, 2169-9291",
+		"issue": "8",
+		"journalAbbreviation": "JGR Oceans",
+		"language": "en",
+		"license": "http://creativecommons.org/licenses/by/4.0/",
+		"page": "6482-6506",
+		"publisher": "American Geophysical Union (AGU)",
+		"source": "Crossref",
+		"title": "Near‐bed hydrodynamics and turbulence below a large‐scale plunging breaking wave over a mobile barred bed profile",
+		"URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2016JC011909",
+		"volume": "121",
+		"author": [
+			{
+				"family": "Van Der Zanden",
+				"given": "J."
+			},
+			{
+				"family": "Van Der A",
+				"given": "D. A."
+			},
+			{
+				"family": "Hurther",
+				"given": "D."
+			},
+			{
+				"family": "Cáceres",
+				"given": "I."
+			},
+			{
+				"family": "O'Donoghue",
+				"given": "T."
+			},
+			{
+				"family": "Ribberink",
+				"given": "J. S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2016",
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/WQ4JMT6G",
+		"type": "article-journal",
+		"abstract": "Field data of time-averaged suspended sediment concentration (ssc) are presented from three different UK beaches and a variety of wave conditions. The data are collated into a single analysis to examine the mechanisms associated with sand resuspension in the surf zone. Emphasis is placed upon the relative contribution of bottom and surface generated turbulence in controlling suspended sediment concentration distribution. Inside the surf zone, vortices induced by breaking waves and bores are the main mechanism for sediment resuspension; this process dominates over bottom boundary layer processes. Timeaveraged reference concentration, deﬁned as the ssc at 3.5 cm above the bed, does not correlate with bottom-induced shear stress or predicted ripple steepness. Both reference concentration and vertical distribution of sediment are controlled by the breaking wave (plunging, spilling) characteristics. Within the inner surf zone, hydraulic jumps (associated with strong offshore ﬂows) are responsible for sediment resuspension. Vertical distribution of sediment is parameterised using a convective type time-averaged suspended sediment concentration proﬁle. Reference concentration is highly correlated with wave breaking type, as deﬁned by the local breaker parameter. The mixing parameter depends also on the wave breaking type and may be expressed as a fraction of the local water depth. q 2000 Elsevier Science B.V. All rights reserved.",
+		"container-title": "Marine Geology",
+		"DOI": "10.1016/s0025-3227(00)00025-6",
+		"ISSN": "0025-3227",
+		"issue": "1-2",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "167-187",
+		"publisher": "Elsevier BV",
+		"source": "Crossref",
+		"title": "Sediment resuspension on beaches: response to breaking waves",
+		"title-short": "Sediment resuspension on beaches",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0025322700000256",
+		"volume": "167",
+		"author": [
+			{
+				"family": "Voulgaris",
+				"given": "G."
+			},
+			{
+				"family": "Collins",
+				"given": "M.B."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2000",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/BX4MDZKP",
+		"type": "article-journal",
+		"abstract": "This study presents an empirical parameterization of wave front slope angle used in the characterization of shoaling and breaking waves in nearshore environment. A large amount of experimental datasets is analyzed for determining possible values of the wave front slope angles. Results indicate that the slope angle increases with wave shoaling and decreases when wave breaks. For the data used here, the maximum slope angle is around 0.8 rad at the breakpoint. Two empirical formulas developed based on data analysis establish relationships between the wave front slope angle and other parameters of engineering interest. Speciﬁcally, the ﬁrst formula expresses the local wave front slope angle as a function of the local wave parameters. The applicability of this formula to regular and random shoaling and breaking waves is veriﬁed using extensive datasets. The second formula deﬁnes the critical wave front slope angle for wave breaking as a function of the relative water depth and bed slope. This formula is shown applicable to both the ﬁrst and second breakpoints for regular wave breaking over sloping and barred beaches. A combination of these two formulas provides estimates of the incipient breaking wave heights which are in good agreement with independent experimental data.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2017.06.008",
+		"ISSN": "0378-3839",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "80-87",
+		"publisher": "Elsevier BV",
+		"source": "Crossref",
+		"title": "Parameterization of nearshore wave front slope",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383916301399",
+		"volume": "127",
+		"author": [
+			{
+				"family": "Zhang",
+				"given": "Chi"
+			},
+			{
+				"family": "Zhang",
+				"given": "Qingyang"
+			},
+			{
+				"family": "Zheng",
+				"given": "Jinhai"
+			},
+			{
+				"family": "Demirbilek",
+				"given": "Zeki"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2017",
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/KTTWDYS5",
+		"type": "article-journal",
+		"abstract": "This study investigates the combined effect of the breaking and energy dissipation of water waves by variable bottoms across the surf zone. The shoreline is set up as a partially reﬂecting vertical wall in the solution technique, with shelves between the steps that approximate the geometric proﬁle of the varied bottom over the surf zone. The eigenfunctions over the shelves are matched on the connecting step using the conservations of mass and momentum. The impacts of breaking and energy dissipation are implemented in the proposed eigenfunction matching method using the energy-dissipation factors, which are modeled by empirical formulas. The proposed model is validated by comparing its results with the experimental data available in the literature. Some benchmark results of wave scattering by a rectangular breakwater near a partially reﬂecting vertical wall are provided and discussed. In addition, wave breaking and dissipation in the proposed model using different empirical formulas are discussed.",
+		"container-title": "Journal of Marine Science and Engineering",
+		"DOI": "10.3390/jmse11010062",
+		"ISSN": "2077-1312",
+		"issue": "1",
+		"journalAbbreviation": "JMSE",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"page": "62",
+		"publisher": "MDPI AG",
+		"source": "Crossref",
+		"title": "Step Approximation on Water Wave Breaking and Dissipation over Variable Bottoms across the Surf Zone",
+		"URL": "https://www.mdpi.com/2077-1312/11/1/62",
+		"volume": "11",
+		"author": [
+			{
+				"family": "Chang",
+				"given": "Jen-Yi"
+			},
+			{
+				"family": "Tsai",
+				"given": "Chia-Cheng"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2023",
+					1,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/SGJRFKZQ",
+		"type": "article-journal",
+		"abstract": "The mechanisms through which wave action induces cliff erosion are not well quantified, which limits our ability to model future cliff erosion. Previous studies have investigated using seismic measurements of cliff-top ground motion from wave impacts as a proxy for potential wave driven cliff erosion. However, most attention has focussed on averaged hourly statistics, rather than at the individual wave impact scale. Higher temporal resolution studies are needed to determine the extent to which frequent, low magnitude impacts transfer wave energy into cliff rock, compared to violent impacts that occur much less frequently. We carried out fieldwork in Taranaki, New Zealand on a cliff that is exposed to broken, breaking, and unbroken wave impacts at different tidal stages. Synchronized seismometer, wave gauge, and video data were collected to observe a range of wave impact types under different marine conditions. Approximately 7500 wave impacts were manually classified into eight groups according to the stage of wave transformation at impact using video data. Corresponding seismic signals were then analysed to compare ground motion and impact types. The greatest peaks in ground motion were associated with impact classes identifiable by the wave breaking just in front of, or onto the cliff face. Waves classed as broken and unbroken had a median displacement of 4.2 μm and 5.1 μm, respectively, whereas breaking wave impact classes had a median displacement value of 25.8 μm. Spectral analyses of impact types suggest that different impacts produce peaks in energy at different frequency bands, and the total energy transfer is higher for breaking wave impact classes. This research provides a first step in assessing the spectral signature of wave impacts at an individual wave scale, providing a new method to investigate wave–cliff interaction.",
+		"container-title": "Earth Surface Processes and Landforms",
+		"DOI": "10.1002/esp.5426",
+		"ISSN": "0197-9337, 1096-9837",
+		"issue": "12",
+		"journalAbbreviation": "Earth Surf Processes Landf",
+		"language": "en",
+		"page": "2833-2845",
+		"source": "DOI.org (Crossref)",
+		"title": "Seismic signatures of individual wave impacts on a coastal cliff",
+		"URL": "https://onlinelibrary.wiley.com/doi/10.1002/esp.5426",
+		"volume": "47",
+		"author": [
+			{
+				"family": "Thompson",
+				"given": "Catriona F."
+			},
+			{
+				"family": "Dickson",
+				"given": "Mark E."
+			},
+			{
+				"family": "Young",
+				"given": "Adam P."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					9,
+					30
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/9FLP9CXB",
+		"type": "thesis",
+		"abstract": "Stochastic wave formulations and models are the most common tools for the assessment and forecast of sea surface conditions. Their ability to account for some of the processes encountered by waves during their evolution remains however a central question. Among other processes, the wave dissipation is for instance still poorly quantified and traditional methods for wave measurements fail to proper insight into its physics in a wide range of conditions. In this context, the work presented in this PhD aims to explore available observation techniques for their application to several quantitative aspects of the dissipation of wave energy, and particularly for short wave modulated by strong tidal currents, for short wave modulated by longer waves. This work takes advantage of the BBWAVES oceanic campaigns, especially planned to explore questions related to wave and current interactions. Data from a large variety of sensors are analyzed. The campaign provides the ground for the test of a new design of drifting buoy aimed at measuring waves in areas of strong tidal current. Its performances are verified and the description it provides of the area is explored. From simultaneous measurements, it was possible to highlight the actual inaccuracies in wave model capabilities as well as the contribution of the error contained in the atmospheric modeling over strong tidal currents to the misevaluation of sea states. This work also used an extensive dataset from a stereo video experiment in the Black Sea to investigate wave breaking in bimodal sea state conditions. These measurements have revealed the influence of long wave modulation over short wave breaking.",
+		"genre": "thèse de Doctorat",
+		"language": "en",
+		"publisher": "l'Université Bretagne Loire",
+		"source": "Zotero",
+		"title": "Sea surface and energy dissipation",
+		"author": [
+			{
+				"family": "Guimarães",
+				"given": "Pedro Veras"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2018"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/FPCVM42F",
+		"type": "book",
+		"collection-title": "Elsevier ocean engineering book series",
+		"ISBN": "0-08-043317-0",
+		"publisher": "Elsevier",
+		"title": "Wind generated ocean waves",
+		"author": [
+			{
+				"family": "Young",
+				"given": "Ian R."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1999"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/4DV6JNK4",
+		"type": "book",
+		"ISBN": "978-85-68539-00-2",
+		"language": "pt",
+		"publisher": "Editora Textos",
+		"source": "Câmara Brasileira do Livro ISBN",
+		"title": "Introdução às ciências do mar",
+		"issued": {
+			"date-parts": [
+				[
+					"2014",
+					9,
+					25
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/76WZKVHQ",
+		"type": "chapter",
+		"container-title": "Introdução às Ciências do Mar",
+		"ISBN": "978-85-68539-00-2",
+		"publisher": "Editora Textos",
+		"title": "Ondas",
+		"editor": [
+			{
+				"family": "Castello",
+				"given": "Jorge P."
+			},
+			{
+				"family": "Krug",
+				"given": "Luiz C."
+			}
+		],
+		"author": [
+			{
+				"family": "Fernandes",
+				"given": "Elisa H. L."
+			},
+			{
+				"family": "Moller Jr.",
+				"given": "Osmar O."
+			},
+			{
+				"family": "Cuchiara",
+				"given": "Débora C."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2017"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/TEKX7ZWT",
+		"type": "document",
+		"title": "Solitary Wave Overturning-kanoa_pick"
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/KHWEX6UX",
+		"type": "book",
+		"abstract": "Wave breaking represents one of the most interesting and challenging problems for fluid mechanics and physical oceanography. Over the last 15 years our understanding has undergone a dramatic leap forward, and wave breaking has emerged as a process whose physics is clarified and quantified. Ocean wave breaking plays the primary role in the air-sea exchange of momentum, mass and heat, and it is of significant importance for ocean remote sensing, coastal and ocean engineering, navigation and other practical applications. This book outlines the state of the art in our understanding of wave breaking and presents the main outstanding problems. It is a valuable resource for anyone interested in this topic: researchers, modellers, forecasters, engineers and graduate students in physical oceanography, meteorology and ocean engineering.",
+		"DOI": "10.1017/CBO9780511736162",
+		"edition": "1",
+		"ISBN": "978-1-107-00158-9",
+		"language": "en",
+		"license": "https://www.cambridge.org/core/terms",
+		"publisher": "Cambridge University Press",
+		"source": "DOI.org (Crossref)",
+		"title": "Breaking and Dissipation of Ocean Surface Waves",
+		"URL": "https://www.cambridge.org/core/product/identifier/9780511736162/type/book",
+		"author": [
+			{
+				"family": "Babanin",
+				"given": "Alexander"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2011",
+					5,
+					19
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/988IB5B5",
+		"type": "article-journal",
+		"abstract": "Breaking of ocean surface waves",
+		"container-title": "Acta Physica Slovaca. Reviews and Tutorials",
+		"DOI": "10.2478/v10155-010-0097-5",
+		"ISSN": "1336-040X, 0323-0465",
+		"issue": "4",
+		"language": "en",
+		"source": "DOI.org (Crossref)",
+		"title": "Breaking of ocean surface waves",
+		"URL": "https://www.degruyter.com/doi/10.2478/v10155-010-0097-5",
+		"volume": "59",
+		"author": [
+			{
+				"family": "Babanin",
+				"given": "A."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2009",
+					8,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/ZJ5QXZ7N",
+		"type": "book",
+		"language": "en",
+		"publisher": "Laboratoire d’Océanographie Physique et Spatiale, Brest, France",
+		"source": "Zotero",
+		"title": "Ocean waves in geosciences",
+		"URL": "doi: 10.13140/RG.2.2.16019.78888/12",
+		"author": [
+			{
+				"family": "Ardhuin",
+				"given": "Fabrice"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2024"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/T8XS29C2",
+		"type": "document",
+		"title": "pdfcoffee.com_water-wave-mechanics-for-engineers-and-scientists-3-pdf-free"
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/8TEM4S47",
+		"type": "book",
+		"collection-title": "Advanced Series on Ocean Engineering",
+		"ISBN": "981-02-0420-5",
+		"number-of-volumes": "4",
+		"publisher": "World Scientific Publishing Co. Pte. Ltd",
+		"title": "Water Wave Mechanics For Engineers And Scientists",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Dean",
+				"given": "Robert G."
+			},
+			{
+				"family": "Dalrymple",
+				"given": "Rober A."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1984"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/J7NSSMG2",
+		"type": "article-journal",
+		"container-title": "Annals of the New York Academy of Sciences",
+		"DOI": "10.1111/j.1749-6632.1949.tb27281.x",
+		"ISSN": "0077-8923, 1749-6632",
+		"issue": "3",
+		"journalAbbreviation": "Annals of the New York Academy of Sciences",
+		"language": "en",
+		"license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+		"page": "376-424",
+		"source": "DOI.org (Crossref)",
+		"title": "THE SOLITARY WAVE THEORY AND ITS APPLICATION TO SURF PROBLEMS",
+		"URL": "https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/j.1749-6632.1949.tb27281.x",
+		"volume": "51",
+		"author": [
+			{
+				"family": "Munk",
+				"given": "Walter H."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1949",
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/42XK3MUP",
+		"type": "article-journal",
+		"abstract": "It is no more possible to speak of the origin of ocean waves than it is to speak of the origin of sound waves, or of electromagnetic waves. Different types of waves exist, often simultaneously, and these differ from one another with respect to their origin and generation.",
+		"container-title": "Coastal Engineering Proceedings",
+		"DOI": "10.9753/icce.v1.1",
+		"ISSN": "2156-1028, 0589-087X",
+		"issue": "1",
+		"journalAbbreviation": "Int. Conf. Coastal. Eng.",
+		"language": "en",
+		"page": "1",
+		"source": "DOI.org (Crossref)",
+		"title": "ORIGIN AND GENERATION OF WAVES",
+		"URL": "https://icce-ojs-tamu.tdl.org/icce/article/view/904",
+		"author": [
+			{
+				"family": "Munk",
+				"given": "Walter H."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1950",
+					1,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/ZKBD6W89",
+		"type": "article-journal",
+		"container-title": "Annual Review of Fluid Mechanics",
+		"DOI": "10.1146/annurev.fl.15.010183.001053",
+		"ISSN": "0066-4189, 1545-4479",
+		"issue": "1",
+		"journalAbbreviation": "Annu. Rev. Fluid Mech.",
+		"language": "en",
+		"page": "149-178",
+		"source": "DOI.org (Crossref)",
+		"title": "Breaking Waves on Beaches",
+		"URL": "https://www.annualreviews.org/doi/10.1146/annurev.fl.15.010183.001053",
+		"volume": "15",
+		"author": [
+			{
+				"family": "Peregrine",
+				"given": "D H"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1983",
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/RB2X5EXH",
+		"type": "article-journal",
+		"abstract": "The topic of this work is the coastal zone of Nazaré (located in central western mainland Portugal) and adjacent offshore, in particular the submarine canyon, summarizing and organizing available information in order to be used by a wide public. The physical characterization, mainly focused on the geomorphology and coastal dynamics, is based on previously published works but also on new data. The information here provided aims to help tourists not familiar with the region, namely those involved in surfing practices, in order to understand the peculiar setting and the expected waves. An explanation for the genesis of the Nazaré giant waves is also provided.",
+		"language": "en",
+		"source": "Zotero",
+		"title": "THE NAZARE COAST, THE SUBMARINE CANYOY AND THE GIANT WAVES",
+		"author": [
+			{
+				"family": "Cunha",
+				"given": "Pedro Proença"
+			},
+			{
+				"family": "Gouveia",
+				"given": "Margarida Porto"
+			}
+		]
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/T4D52AGH",
+		"type": "article-journal",
+		"abstract": "There are few high-resolution field observations of the water surface during breaking owing to the difficulty of collecting spatially dense measurements in the surf zone, and thus the factors influencing breaking-wave shape in field conditions remain poorly understood. Here, the shape and evolution of plunging breakers is analyzed quantitatively using three-dimensional scans of the water surface collected at high spatial and temporal resolution with a multi-beam terrestrial lidar scanner. The observed internal void shapes in plunging breakers agree well with previously developed theoretical shapes at the onset of breaking, and become more elongated and less steep as breaking progresses. The normalized void area increases as the local bottom slope steepens and as the breaking depth decreases. The void shape becomes more circular as the local bottom slope and the ratio of breaking water depth to wavelength increase, as well as in conditions with opposing winds.",
+		"container-title": "Geophysical Research Letters",
+		"DOI": "10.1029/2021GL093664",
+		"ISSN": "0094-8276, 1944-8007",
+		"issue": "16",
+		"journalAbbreviation": "Geophysical Research Letters",
+		"language": "en",
+		"page": "e2021GL093664",
+		"source": "DOI.org (Crossref)",
+		"title": "Field Observations of the Evolution of Plunging‐Wave Shapes",
+		"URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021GL093664",
+		"volume": "48",
+		"author": [
+			{
+				"family": "O'Dea",
+				"given": "Annika"
+			},
+			{
+				"family": "Brodie",
+				"given": "Katherine"
+			},
+			{
+				"family": "Elgar",
+				"given": "Steve"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2021",
+					8,
+					28
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/3JP7X9LB",
+		"type": "article-journal",
+		"container-title": "Journal of Geophysical Research",
+		"DOI": "10.1029/JB073i012p03651",
+		"ISSN": "01480227",
+		"issue": "12",
+		"journalAbbreviation": "J. Geophys. Res.",
+		"language": "en",
+		"license": "http://doi.wiley.com/10.1002/tdm_license_1.1",
+		"page": "3651-3659",
+		"source": "DOI.org (Crossref)",
+		"title": "Breaker type classification on three laboratory beaches",
+		"URL": "http://doi.wiley.com/10.1029/JB073i012p03651",
+		"volume": "73",
+		"author": [
+			{
+				"family": "Galvin",
+				"given": "Cyril J."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1968",
+					6,
+					15
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/7JZ543GZ",
+		"type": "article-journal",
+		"abstract": "Time-dependent flows such as occur in breaking surface waves are often most con- veniently described in parametric form, with the coordinate\n              z\n              and velocity potential χ each expressed in terms of a third complex variable ω and the time\n              t\n              .\n            \n            \n              In this paper we discuss some interesting flows given in terms of elementary functions of ω and\n              t\n              . Included are the Stokes 120° corner flow, the 45° rotor or rotating wedge, and a decelerated upwelling flow, with an exactly plane surface.\n            \n            Lastly it is shown that a class of cubic flows, which are related to the plane upwelling flow just mentioned, has a free surface that corresponds with remarkable accuracy to the forward face of an overturning, or plunging, breaker.",
+		"container-title": "Journal of Fluid Mechanics",
+		"DOI": "10.1017/S0022112082001967",
+		"ISSN": "0022-1120, 1469-7645",
+		"journalAbbreviation": "J. Fluid Mech.",
+		"language": "en",
+		"license": "https://www.cambridge.org/core/terms",
+		"page": "403-424",
+		"source": "DOI.org (Crossref)",
+		"title": "Parametric solutions for breaking waves",
+		"URL": "https://www.cambridge.org/core/product/identifier/S0022112082001967/type/journal_article",
+		"volume": "121",
+		"author": [
+			{
+				"family": "Longuet-Higgins",
+				"given": "M. S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1982",
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/D5BIX25Y",
+		"type": "document",
+		"title": "leckler (2013) - tese - Measurements of short water waves using stereo matched image sequences"
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/NQG2SD8M",
+		"type": "article-journal",
+		"abstract": "A low-cost stereo vision technique is presented to estimate the ocean wave field in space and time. The method costs only about 1% of traditional instruments for wave measurements and is even cheaper and easier to implement than typical stereo video techniques. Despite the system providing lower-resolution data than higher-grade stereo video systems with advanced optics and synchronisation tools, the low-cost video synchronisation scheme does not require dedicated acquisition software, triggers, and cables, making the system completely portable. The system's performance was validated using a co-located pressure gauge, enabling wave measurements during experimental campaigns conducted in shallow water and the surf zone. The wave data obtained using the proposed method with two action cameras showed very small deviations in significant wave height measurements and effectively identified the dominant frequency in the wave field. Although this system is currently designed for a fixed setup, it can be adapted for use on mobile platforms such as ships, drones, or other moving systems, provided that appropriate motion correction is applied. The results indicate a higher significant wave height when considering spatial wave fields than in the temporal point elevation series. The low-cost stereo video method is a promising approach for acquiring spatiotemporal wave data for specific wave-related engineering problems.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2024.104694",
+		"ISSN": "03783839",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"page": "104694",
+		"source": "DOI.org (Crossref)",
+		"title": "Nearshore space-time ocean wave observation using low-cost video cameras",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383924002424",
+		"volume": "197",
+		"author": [
+			{
+				"family": "Vieira",
+				"given": "Matheus"
+			},
+			{
+				"family": "Guedes Soares",
+				"given": "C."
+			},
+			{
+				"family": "Guimarães",
+				"given": "Pedro V."
+			},
+			{
+				"family": "Bergamasco",
+				"given": "Filippo"
+			},
+			{
+				"family": "Campos",
+				"given": "Ricardo M."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/LSHRU8AV",
+		"type": "article-journal",
+		"abstract": "Abstract\n            \n              Stereo imaging of the sea surface elevation provides unique field data to investigate the geometry and dynamics of oceanic waves. Typically, this technique allows retrieving the 4-D ocean topography (3-D space + time) at high frequency (up to 15–20 Hz) over a sea surface region of area ~10\n              4\n              m\n              2\n              . Stereo data fill the existing wide gap between sea surface elevation time-measurements, like the local observation provided by wave-buoys, and large-scale ocean observations by satellites. The analysis of stereo images provides a direct measurement of the wavefield without the need of any linear-wave theory assumption, so it is particularly interesting to investigate the nonlinearities of the surface, wave-current interaction, rogue waves, wave breaking, air-sea interaction, and potentially other processes not explored yet. In this context, this open dataset aims to provide, for the first time, valuable stereo measurements collected in different seas and wave conditions to invite the ocean-wave scientific community to continue exploring these data and to contribute to a better understanding of the nature of the sea surface dynamics.",
+		"container-title": "Scientific Data",
+		"DOI": "10.1038/s41597-020-0492-9",
+		"ISSN": "2052-4463",
+		"issue": "1",
+		"journalAbbreviation": "Sci Data",
+		"language": "en",
+		"page": "145",
+		"source": "DOI.org (Crossref)",
+		"title": "A data set of sea surface stereo images to resolve space-time wave fields",
+		"URL": "https://www.nature.com/articles/s41597-020-0492-9",
+		"volume": "7",
+		"author": [
+			{
+				"family": "Guimarães",
+				"given": "Pedro Veras"
+			},
+			{
+				"family": "Ardhuin",
+				"given": "Fabrice"
+			},
+			{
+				"family": "Bergamasco",
+				"given": "Filippo"
+			},
+			{
+				"family": "Leckler",
+				"given": "Fabien"
+			},
+			{
+				"family": "Filipot",
+				"given": "Jean-François"
+			},
+			{
+				"family": "Shim",
+				"given": "Jae-Seol"
+			},
+			{
+				"family": "Dulov",
+				"given": "Vladimir"
+			},
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2020",
+					5,
+					15
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/6WX88LB5",
+		"type": "article-journal",
+		"abstract": "Stereo 3D reconstruction of ocean waves is gaining more and more popularity in the oceanographic community and industry. Indeed, recent advances of both computer vision algorithms and computer processing power now allow the study of the spatio-temporal wave ﬁeld with unprecedented accuracy, especially at small scales. Even if simple in theory, multiple details are diﬃcult to be mastered for a practitioner, so that the implementation of a sea-waves 3D reconstruction pipeline is in general considered a complex task. For instance, camera calibration, reliable stereo feature matching and mean sea-plane estimation are all factors for which a well designed implementation can make the diﬀerence to obtain valuable results. For this reason, we believe that the open availability of a well tested software package that automates the reconstruction process from stereo images to a 3D point cloud would be a valuable addition for future researches in this area.",
+		"container-title": "Computers & Geosciences",
+		"DOI": "10.1016/j.cageo.2017.07.001",
+		"ISSN": "00983004",
+		"journalAbbreviation": "Computers & Geosciences",
+		"language": "en",
+		"page": "28-36",
+		"source": "DOI.org (Crossref)",
+		"title": "WASS: An open-source pipeline for 3D stereo reconstruction of ocean waves",
+		"title-short": "WASS",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0098300417304302",
+		"volume": "107",
+		"author": [
+			{
+				"family": "Bergamasco",
+				"given": "Filippo"
+			},
+			{
+				"family": "Torsello",
+				"given": "Andrea"
+			},
+			{
+				"family": "Sclavo",
+				"given": "Mauro"
+			},
+			{
+				"family": "Barbariol",
+				"given": "Francesco"
+			},
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2017",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/FDI6W46Y",
+		"type": "article-journal",
+		"abstract": "Image analysis techniques are used for retrieving water surface elevation fields spatially and temporally from CCD-images and CCD-image-sequences. The technique proposed herein utilizes binocular stereogrammetry to recover topographic information from a sequence of synchronous, overlapping video images. The method used differs from the traditional stereo-photogrammetric analysis of a single stereo-pair because the use of video allows for a continuous sequence of stereo-images to be digitally sampled and analyzed. For data acquisition two synchronized progressivescan cameras were used.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2006.06.012",
+		"ISSN": "03783839",
+		"issue": "12",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "1013-1032",
+		"source": "DOI.org (Crossref)",
+		"title": "Measurements of short water waves using stereo matched image sequences",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383906000962",
+		"volume": "53",
+		"author": [
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2006",
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/AW4M4KUY",
+		"type": "thesis",
+		"genre": "thèse de Doctorat",
+		"publisher": "Université de Bretagne Occidentale",
+		"title": "Observation et modélisation du déferlement des vagues",
+		"author": [
+			{
+				"family": "Leckler",
+				"given": "Fabien"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2013"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/75KIXGRV",
+		"type": "article-journal",
+		"abstract": "Stereo video techniques are effective for estimating the space–time wave dynamics over an area of the ocean. Indeed, a stereo camera view allows retrieval of both spatial and temporal data whose statistical content is richer than that of time series data retrieved from point wave probes. We present an application of the Wave Acquisition Stereo System (WASS) for the analysis of offshore video measurements of gravity waves in the Northern Adriatic Sea and near the southern seashore of the Crimean peninsula, in the Black Sea. We use classical epipolar techniques to reconstruct the sea surface from the stereo pairs sequentially in time, viz. a sequence of spatial snapshots. We also present a variational approach that exploits the entire data image set providing a global space–time imaging of the sea surface, viz. simultaneous reconstruction of several spatial snapshots of the surface in order to guarantee continuity of the sea surface both in space and time. Analysis of the WASS measurements show that the sea surface can be accurately estimated in space and time together, yielding associated directional spectra and wave statistics at a point in time that agrees well with probabilistic models. In particular, WASS stereo imaging is able to capture typical features of the wave surface, especially the crest-to-trough asymmetry due to second order nonlinearities, and the observed shape of large waves are fairly described by theoretical models based on the theory of quasi-determinism (Boccotti, 2000). Further, we investigate space–time extremes of the observed stationary sea states, viz. the largest surface wave heights expected over a given area during the sea state duration. The WASS analysis provides the ﬁrst experimental proof that a space–time extreme is generally larger than that observed in time via point measurements, in agreement with the predictions based on stochastic theories for global maxima of Gaussian ﬁelds.",
+		"container-title": "Ocean Modelling",
+		"DOI": "10.1016/j.ocemod.2013.01.001",
+		"ISSN": "14635003",
+		"journalAbbreviation": "Ocean Modelling",
+		"language": "en",
+		"page": "103-115",
+		"source": "DOI.org (Crossref)",
+		"title": "Space–time measurements of oceanic sea states",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S1463500313000036",
+		"volume": "70",
+		"author": [
+			{
+				"family": "Fedele",
+				"given": "Francesco"
+			},
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			},
+			{
+				"family": "Gallego",
+				"given": "Guillermo"
+			},
+			{
+				"family": "Shih",
+				"given": "Ping-Chang"
+			},
+			{
+				"family": "Yezzi",
+				"given": "Anthony"
+			},
+			{
+				"family": "Barbariol",
+				"given": "Francesco"
+			},
+			{
+				"family": "Ardhuin",
+				"given": "Fabrice"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2013",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/GB52XJ8A",
+		"type": "article-journal",
+		"abstract": "This study exploits a convenient, stable, accurate estimation of the spatio-temporal distribution of ocean wave heights by stereo observation using a single unmanned aerial vehicle (UAV) with two independent optical cameras fixed to it. To accurately estimate the spatio-temporal distribution of water levels, the photographing rate of each camera is set to 240 frames per second (fps), and luminescence captured during flight is used to realize the time synchronization within ~ 4 ms between the cameras. Based on the setting of the UAV and the cameras, we carry out aerial stereo observation of the spatio-temporal distribution of nearshore water levels. The estimated water levels showed good agreement with ground truth observation. We examine the dependence of the estimation accuracy on the photographing time difference between the cameras. Simulations were conducted to increase the time difference by decreasing the photographing rate. The estimation based on low photographing rates (e.g., 60 and 30 fps) likely failed when breaking wave crests prevailed in the optical images. This indicates that strict time synchronization (e.g., ~ 4 ms) between the cameras is an important, necessary condition to accomplish accurate stereo observation of ocean waves including wave breaking.",
+		"container-title": "Journal of Marine Science and Technology",
+		"DOI": "10.1007/s00773-024-01005-3",
+		"ISSN": "0948-4280, 1437-8213",
+		"issue": "3",
+		"journalAbbreviation": "J Mar Sci Technol",
+		"language": "en",
+		"page": "508-518",
+		"source": "DOI.org (Crossref)",
+		"title": "Air-borne stereo observation of ocean wave height using two independent cameras from a single unmanned aerial vehicle",
+		"URL": "https://link.springer.com/10.1007/s00773-024-01005-3",
+		"volume": "29",
+		"author": [
+			{
+				"family": "Sawada",
+				"given": "Naoki"
+			},
+			{
+				"family": "Inazu",
+				"given": "Daisuke"
+			},
+			{
+				"family": "Wu",
+				"given": "Lianhui"
+			},
+			{
+				"family": "Ikeya",
+				"given": "Tsuyoshi"
+			},
+			{
+				"family": "Okayasu",
+				"given": "Akio"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/HDJJZ55J",
+		"type": "book",
+		"DOI": "10.1007/978-3-540-77974-2",
+		"ISBN": "978-3-540-77973-5",
+		"language": "en",
+		"license": "http://www.springer.com/tdm",
+		"publisher": "Springer Berlin Heidelberg",
+		"publisher-place": "Berlin, Heidelberg",
+		"source": "DOI.org (Crossref)",
+		"title": "Computational Geometry: Algorithms and Applications",
+		"title-short": "Computational Geometry",
+		"URL": "http://link.springer.com/10.1007/978-3-540-77974-2",
+		"author": [
+			{
+				"family": "De Berg",
+				"given": "Mark"
+			},
+			{
+				"family": "Cheong",
+				"given": "Otfried"
+			},
+			{
+				"family": "Van Kreveld",
+				"given": "Marc"
+			},
+			{
+				"family": "Overmars",
+				"given": "Mark"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2008"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/UIAPPPL8",
+		"type": "article-journal",
+		"language": "fr",
+		"source": "Zotero",
+		"title": "Sur la sphère vide. A la memoire de Georges Voronoi",
+		"author": [
+			{
+				"family": "Delaunay",
+				"given": "B"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1934"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/VUX73JBV",
+		"type": "article-journal",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2008.03.004",
+		"ISSN": "03783839",
+		"issue": "12",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "967-974",
+		"source": "DOI.org (Crossref)",
+		"title": "The effect of relative crest submergence on wave breaking over submerged slopes",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383908000604",
+		"volume": "55",
+		"author": [
+			{
+				"family": "Blenkinsopp",
+				"given": "C.E."
+			},
+			{
+				"family": "Chaplin",
+				"given": "J.R."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					19
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2008",
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/FWLK7FJX",
+		"type": "article-journal",
+		"abstract": "We develop a novel remote sensing technique for the observation of waves on the ocean surface. Our method infers the 3-D waveform and radiance of oceanic sea states via a variational stereo imagery formulation. In this setting, the shape and radiance of the wave surface are given by minimizers of a composite energy functional that combines a photometric matching term along with regularization terms involving the smoothness of the unknowns. The desired ocean surface shape and radiance are the solution of a system of coupled partial differential equations derived from the optimality conditions of the energy functional. The proposed method is naturally extended to study the spatiotemporal dynamics of ocean waves and applied to three sets of stereo video data. Statistical and spectral analysis are carried out. Our results provide evidence that the observed omnidirectional wavenumber spectrum S(k) decays as k−2.5 is in agreement with Zakharov’s theory (1999). Furthermore, the 3-D spectrum of the reconstructed wave surface is exploited to estimate wave dispersion and currents.",
+		"container-title": "IEEE Transactions on Geoscience and Remote Sensing",
+		"DOI": "10.1109/TGRS.2011.2150230",
+		"ISSN": "0196-2892, 1558-0644",
+		"issue": "11",
+		"journalAbbreviation": "IEEE Trans. Geosci. Remote Sensing",
+		"language": "en",
+		"license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+		"page": "4445-4457",
+		"source": "DOI.org (Crossref)",
+		"title": "A Variational Stereo Method for the Three-Dimensional Reconstruction of Ocean Waves",
+		"URL": "http://ieeexplore.ieee.org/document/5887409/",
+		"volume": "49",
+		"author": [
+			{
+				"family": "Gallego",
+				"given": "Guillermo"
+			},
+			{
+				"family": "Yezzi",
+				"given": "Anthony"
+			},
+			{
+				"family": "Fedele",
+				"given": "Francesco"
+			},
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					19
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2011",
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/6Q4IP4BX",
+		"type": "article-journal",
+		"abstract": "The designer of a stereo imaging system often needs to know how the various system parameters affect the range estimation error. The probability density function of the range estimation error and the expected value of the range error magnitude are derived in terms of the various design parameters. In addition, the relative range error is proposed as a better way of quantifying the range resolution of a stereo imaging system.",
+		"container-title": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+		"DOI": "10.1109/34.55106",
+		"ISSN": "01628828",
+		"issue": "5",
+		"journalAbbreviation": "IEEE Trans. Pattern Anal. Machine Intell.",
+		"language": "en",
+		"license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+		"page": "467-470",
+		"source": "DOI.org (Crossref)",
+		"title": "Stochastic analysis of stereo quantization error",
+		"URL": "http://ieeexplore.ieee.org/document/55106/",
+		"volume": "12",
+		"author": [
+			{
+				"family": "Rodriguez",
+				"given": "J.J."
+			},
+			{
+				"family": "Aggarwal",
+				"given": "J.K."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					19
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1990",
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/8UTIR72P",
+		"type": "article-journal",
+		"journalAbbreviation": "Journal of Coastal Research",
+		"title": "Predicting the Breaking Intensity of Surfing Waves",
+		"author": [
+			{
+				"family": "Mead",
+				"given": "Shaw"
+			},
+			{
+				"family": "Black",
+				"given": "Kerry"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2001"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/638RZX46",
+		"type": "article-journal",
+		"abstract": "In this paper, an observational space–time ensemble of sea surface elevations is investigated in search of the highest waves of the sea state. Wave data were gathered by means of a stereo camera system, which was installed on top of a ﬁxed oceanographic platform located in the Adriatic Sea (Italy). Waves were measured during a mature sea state with an average wind speed of 11 m s21. By examining the space–time ensemble, the 3D wave groups have been isolated while evolving in the 2D space and grabbed ‘‘when and where’’ they have been close to the apex of their development, thus exhibiting large surface displacements. The authors have selected the groups displaying maximal crest height exceeding the threshold adopted to deﬁne rogue waves in a time record, that is, 1.25 times the signiﬁcant wave height (Hs). The records at the spatial positions where such large crests occurred have been analyzed to derive the empirical distributions of crest and wave heights, which have been compared against standard statistical linear and nonlinear models. Here, the maximal observed wave crests have resulted to be outliers of the standard statistics, behaving as isolated members of the sample, apparently uncorrelated with other waves of the record. However, this study has found that these unexpectedly large wave crests are better approximated by a space–time model for extreme crest heights. The space–time model performance has been improved, deriving a second-order approximation of the linear model, which has provided a fair agreement with the empirical maxima. The present investigation suggests that very large waves may be more numerous than generally expected.",
+		"container-title": "Journal of Physical Oceanography",
+		"DOI": "10.1175/JPO-D-15-0017.1",
+		"ISSN": "0022-3670, 1520-0485",
+		"issue": "9",
+		"language": "en",
+		"page": "2261-2275",
+		"source": "DOI.org (Crossref)",
+		"title": "Observation of Extreme Sea Waves in a Space–Time Ensemble",
+		"URL": "https://journals.ametsoc.org/view/journals/phoc/45/9/jpo-d-15-0017.1.xml",
+		"volume": "45",
+		"author": [
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			},
+			{
+				"family": "Barbariol",
+				"given": "Francesco"
+			},
+			{
+				"family": "Bergamasco",
+				"given": "Filippo"
+			},
+			{
+				"family": "Torsello",
+				"given": "Andrea"
+			},
+			{
+				"family": "Carniel",
+				"given": "Sandro"
+			},
+			{
+				"family": "Sclavo",
+				"given": "Mauro"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					20
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2015",
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/VM64YLUS",
+		"type": "article-journal",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2012.01.007",
+		"ISSN": "03783839",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "127-138",
+		"source": "DOI.org (Crossref)",
+		"title": "Offshore stereo measurements of gravity waves",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383912000166",
+		"volume": "64",
+		"author": [
+			{
+				"family": "Benetazzo",
+				"given": "A."
+			},
+			{
+				"family": "Fedele",
+				"given": "F."
+			},
+			{
+				"family": "Gallego",
+				"given": "G."
+			},
+			{
+				"family": "Shih",
+				"given": "P.-C."
+			},
+			{
+				"family": "Yezzi",
+				"given": "A."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					20
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2012",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/K3UAU76D",
+		"type": "article",
+		"DOI": "10.22541/essoar.174250978.85245614/v1",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"source": "DOI.org (Crossref)",
+		"title": "Sizing the largest ocean waves using the SWOT mission",
+		"URL": "https://essopenarchive.org/doi/full/10.22541/essoar.174250978.85245614/v1",
+		"author": [
+			{
+				"family": "Ardhuin",
+				"given": "Fabrice"
+			},
+			{
+				"family": "Postec",
+				"given": "Taina"
+			},
+			{
+				"family": "Accensi",
+				"given": "Mickael"
+			},
+			{
+				"family": "Piolle",
+				"given": "Jean-François"
+			},
+			{
+				"family": "Dodet",
+				"given": "Guillaume"
+			},
+			{
+				"family": "Passaro",
+				"given": "Marcello"
+			},
+			{
+				"family": "Carlo",
+				"given": "Marine De"
+			},
+			{
+				"family": "Husson",
+				"given": "Romain"
+			},
+			{
+				"family": "Guitton",
+				"given": "Gilles"
+			},
+			{
+				"family": "Collard",
+				"given": "Fabrice"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					3,
+					20
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/8FCZYNBR",
+		"type": "article-journal",
+		"abstract": "PIVlab is a free toolbox and app for MATLAB®. It is used to perform Particle Image Velocimetry (PIV) with image data: A light sheet illuminates particles that are suspended in a fluid. A digital camera records a series of images of the illuminated particles. The input images are divided into sub-images (interrogation areas), and for each of these, a cross-correlation is performed. The resulting correlation matrix is used to estimate the most probable displacement within each interrogation area. PIV is extensively used for flow analyses where a thin laser sheet illuminates suspended particles in the fluid, but also for other moving textures, like cell migration or ultrasonic images. This paper presents several improvements that were implemented in PIVlab, enhancing the robustness of displacement estimates. The benefit of these improvements is evaluated using experimental images and synthetic images of particle and non-particle textures. Linear correlation and repeated correlation increase the robustness and decrease bias and root-mean-square (RMS) error of the displacement estimates. Particle images have a significantly lower bias and RMS error than non-particle images.",
+		"container-title": "Journal of Open Research Software",
+		"DOI": "10.5334/jors.334",
+		"ISSN": "2049-9647",
+		"issue": "1",
+		"journalAbbreviation": "JORS",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"page": "12",
+		"source": "DOI.org (Crossref)",
+		"title": "Particle Image Velocimetry for MATLAB: Accuracy and enhanced algorithms in PIVlab",
+		"title-short": "Particle Image Velocimetry for MATLAB",
+		"URL": "https://openresearchsoftware.metajnl.com/article/10.5334/jors.334/",
+		"volume": "9",
+		"author": [
+			{
+				"family": "Thielicke",
+				"given": "William"
+			},
+			{
+				"family": "Sonntag",
+				"given": "René"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2021",
+					5,
+					31
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/NV8N25K9",
+		"type": "article-journal",
+		"abstract": "Surface waves are important for remote sensing, air–sea exchange, and underwater acoustics. The short gravity wave spectrum is azimuthally broad and bimodal. However, widely used wave models fail to reproduce the degree of observed spreading and azimuthal bimodality. Recent studies show that an azimuthally narrow spectral breaking dissipation due to long‐wave short‐wave modulation significantly improves model performance, highlighting the importance of better understanding the directionality of breaking kinematics. We utilized visible stereo imagery to investigate the directional wave‐breaking kinematics relative to the energy spectrum under aligned and misaligned winds and dominant waves. The results show that the statistical distribution of wave‐breaking kinematics closely aligns with the direction of the dominant waves and is azimuthally unimodal and narrower than the bimodal energy spectrum. These findings confirm the importance of exploring the directionality of breaking to improve our understanding of the spectral energy balance and spectral wave models within the short‐gravity range.",
+		"container-title": "Geophysical Research Letters",
+		"DOI": "10.1029/2025GL116452",
+		"ISSN": "0094-8276, 1944-8007",
+		"issue": "14",
+		"journalAbbreviation": "Geophysical Research Letters",
+		"language": "en",
+		"page": "e2025GL116452",
+		"source": "DOI.org (Crossref)",
+		"title": "Observations of Wave‐Breaking Direction and Energy Spread",
+		"URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL116452",
+		"volume": "52",
+		"author": [
+			{
+				"family": "Akaawase",
+				"given": "Bernard"
+			},
+			{
+				"family": "Romero",
+				"given": "Leonel"
+			},
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					28
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/ACR3PQW8",
+		"type": "article-journal",
+		"abstract": "Field measurements of breaking waves and bubble depths were obtained using a stereo video system collocated with a submerged acoustic Doppler current profiler (ADCP) in the central North Sea. We discriminate between two bubble depths that define an active near‐surface layer and a deeper layer. The active layer intermittently sees short‐lived injected bubble depths from breakers whereas the deeper layer is dominated by persistent passive bubble plumes that remain visible for more than 50 mean wave periods. We augment traditional single‐beam bubble detection methods by utilizing all five beams of the ADCP to achieve broader spatial coverage of bubble plume measurements. The combined wave and bubble observations reveal that deep bubble plumes often occur offset spatially from surface whitecaps, suggesting that Langmuir‐type circulation plays a role in the formation and persistence of deep bubble plumes through vertical and horizontal advection.",
+		"container-title": "Geophysical Research Letters",
+		"DOI": "10.1029/2025GL117684",
+		"ISSN": "0094-8276, 1944-8007",
+		"issue": "21",
+		"journalAbbreviation": "Geophysical Research Letters",
+		"language": "en",
+		"page": "e2025GL117684",
+		"source": "DOI.org (Crossref)",
+		"title": "Whitecaps, Bubbles and Advection: Insights From Concurrent Measurements in the Open Ocean",
+		"title-short": "Whitecaps, Bubbles and Advection",
+		"URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL117684",
+		"volume": "52",
+		"author": [
+			{
+				"family": "Bjørnestad",
+				"given": "Maria"
+			},
+			{
+				"family": "Halsne",
+				"given": "Trygve"
+			},
+			{
+				"family": "Malila",
+				"given": "Mika"
+			},
+			{
+				"family": "Benetazzo",
+				"given": "Alvise"
+			},
+			{
+				"family": "Bergamasco",
+				"given": "Filippo"
+			},
+			{
+				"family": "Pistellato",
+				"given": "Mara"
+			},
+			{
+				"family": "Callaghan",
+				"given": "Adrian H."
+			},
+			{
+				"family": "Davison",
+				"given": "Silvio"
+			},
+			{
+				"family": "Peach",
+				"given": "Joe"
+			},
+			{
+				"family": "Broström",
+				"given": "Göran"
+			},
+			{
+				"family": "Breivik",
+				"given": "Øyvind"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					16
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/UT38QQYU",
+		"type": "article-journal",
+		"abstract": "We present a theoretical analysis of a gyroscopic wave energy converter (GWEC), which generates electricity via the precession induced by the ﬂywheel’s rotation and the pitch motion of a ﬂoating body. The coupled wave–body–gyroscope interaction problem is formulated under the assumptions of linear waves and resulting linear motions of both the ﬂoating body and the gyroscope. Within this framework, we identify the optimal control parameters that maximise the energy absorption efﬁciency. The analysis reveals that the GWEC can theoretically achieve the maximum energy absorption efﬁciency of 1/2 at any wave frequency through appropriate tuning of the ﬂywheel’s rotational speed and the generator parameters. The derived theory is veriﬁed through numerical simulations in both the frequency and time domains. Furthermore, time-domain simulations incorporating the nonlinear gyroscopic response are conducted to assess the limitations of the linear gyroscopic model. These ﬁndings provide valuable insights for the future design of wave energy harvesting technologies.",
+		"container-title": "Journal of Fluid Mechanics",
+		"DOI": "10.1017/jfm.2026.11172",
+		"ISSN": "0022-1120, 1469-7645",
+		"journalAbbreviation": "J. Fluid Mech.",
+		"language": "en",
+		"page": "A20",
+		"source": "DOI.org (Crossref)",
+		"title": "Linear analysis of a gyroscopic wave energy converter: absorbing half of the wave energy over broadband frequencies",
+		"title-short": "Linear analysis of a gyroscopic wave energy converter",
+		"URL": "https://www.cambridge.org/core/product/identifier/S0022112026111720/type/journal_article",
+		"volume": "1029",
+		"author": [
+			{
+				"family": "Iida",
+				"given": "Takahito"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/5XFHTBEW",
+		"type": "article-journal",
+		"abstract": "Surfing is an increasingly popular sport and recreation that holds significant socio-cultural and economic value for coastal communities worldwide. Recently, coastal cities such as the Gold Coast, Australia have acknowledged the importance of surfing in their local and regional coastal management. As such, the collection of surfer usage data is becoming increasingly important for informed policy decision making. For the first time surfer usage data is collected via a commercial coastal camera network and machine learning object detection techniques. The study site, Currumbin Alley, Gold Coast is a highly valued surf break and services both an advanced point break and inner learner wave. SurfzoneAI, a proprietary machine learning model was applied to 2593 hours (245 days) of video footage from a coastal camera at the site to collect surfer usage data. SurfzoneAI detection outputs for detection class ‘surfers surfing’ were combined with the open source Simple Online and Realtime Tracking (SORT) tool, to provide surfing ride count and duration data. The artificial intelligence (AI) model detections performed well (> 80% accuracy) for surfer count and surfing ride count data. Approximately 99,000 individual surfing visits were captured along with 617,000 surfing rides. This equated to an estimate of around six to seven surfing waves per visitor. Surfer usage varied throughout the day with visitation increasing through the morning (4-10am) to peak around 10-11am, drop slightly through lunch (123pm), a slight uptick in the late afternoon (4-5pm) before dropping again into the evening (5-7pm). As would be expected, there was a significantly higher number of average surfer visitors per hour on the weekends (46) as opposed to weekdays (25). There were no clear linear relationships between environmental data and surfer usage. Average ride durations at Currumbin Alley were of the order of 9-10 seconds which is higher than nearby reef and beach breaks. Future work will focus on improving the machine learning outputs, georectification of surfing rides and further exploration of environmental variables on surfer usage through multivariate statistics. Overall the study showed the usefulness of leveraging off existing commercial coastal camera networks to collect surfer usage data and the power of the AI dataset for informed policy decision making.",
+		"language": "en",
+		"source": "Zotero",
+		"title": "Utilising object detection from coastal surf cameras to assess surfer usage",
+		"author": [
+			{
+				"family": "Murray",
+				"given": "Thomas P"
+			},
+			{
+				"family": "Greaves",
+				"given": "Megan C"
+			},
+			{
+				"family": "Ditria",
+				"given": "Luke"
+			},
+			{
+				"family": "Jardine",
+				"given": "Paul"
+			},
+			{
+				"family": "Ditria",
+				"given": "Ellen"
+			},
+			{
+				"family": "Strauss",
+				"given": "Darrell"
+			},
+			{
+				"family": "Tomlinson",
+				"given": "Rodger"
+			},
+			{
+				"family": "Burton",
+				"given": "Paul"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2023"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/9B886KK4",
+		"type": "article-journal",
+		"abstract": "This paper presents a machine learning approach for the automatic identification of rip currents with breaking waves. Rip currents are dangerous fast moving currents of water that result in many deaths by sweeping people out to sea. Most people do not know how to recognize rip currents in order to avoid them. Furthermore, efforts to forecast rip currents are hindered by lack of observations to help train and validate hazard models. The presence of web cams and smart phones have made video and still imagery of the coast ubiquitous and provide a potential source of rip current observations. These same devices could aid public awareness of the presence of rip currents. What is lacking is a method to detect the presence or absence of rip currents from coastal imagery. This paper provides expert labeled training and test data for rip currents. We use Faster R–CNN and a custom temporal aggregation stage to make detections from still images or videos with higher measured accuracy than both humans and other methods of rip current detection previously reported in the literature.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2021.103859",
+		"ISSN": "03783839",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"page": "103859",
+		"source": "DOI.org (Crossref)",
+		"title": "Automated rip current detection with region based convolutional neural networks",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383921000193",
+		"volume": "166",
+		"author": [
+			{
+				"family": "De Silva",
+				"given": "Akila"
+			},
+			{
+				"family": "Mori",
+				"given": "Issei"
+			},
+			{
+				"family": "Dusek",
+				"given": "Gregory"
+			},
+			{
+				"family": "Davis",
+				"given": "James"
+			},
+			{
+				"family": "Pang",
+				"given": "Alex"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2021",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/2NQ5SKE2",
+		"type": "article-journal",
+		"abstract": "Understanding of breaking and broken waves is key for the prediction of nearshore sediment transport and coastal hazards, however the difﬁculty of obtaining measurements of highly unsteady nearshore waves has limited the availability of ﬁeld data. This paper reports on a novel ﬁeld experiment designed to capture the time-varying freesurface throughout the surf and swash zones was conducted on a dissipative sandy beach using an array of 2D LiDAR scanners. Three scanners were deployed from the pier at Saltburn-by-the-Sea, UK for a 6 day period to monitor the surface elevation of nearshore waves from the break point to the runup limit at temporal and spatial resolutions (order of centimetres) rarely achieved in ﬁeld conditions. The experimental setup and the procedure to obtain a continuous time series of surface elevation and wave geometry is described. A new method to accurately determine the break point location is presented and compared to existing methodologies.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2017.07.007",
+		"ISSN": "03783839",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"page": "37-43",
+		"source": "DOI.org (Crossref)",
+		"title": "High-resolution monitoring of wave transformation in the surf zone using a LiDAR scanner array",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383917300467",
+		"volume": "128",
+		"author": [
+			{
+				"family": "Martins",
+				"given": "Kévin"
+			},
+			{
+				"family": "Blenkinsopp",
+				"given": "Chris E."
+			},
+			{
+				"family": "Power",
+				"given": "Hannah E."
+			},
+			{
+				"family": "Bruder",
+				"given": "Brittany"
+			},
+			{
+				"family": "Puleo",
+				"given": "Jack A."
+			},
+			{
+				"family": "Bergsma",
+				"given": "Erwin W.J."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					13
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2017",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/JCT3P7XU",
+		"type": "article-journal",
+		"abstract": "An extensive database of in situ measurements of wave impact pressure on the wall of a composite breakwater and associated explanatory variables (i.e., waves, wind, and water level) was collected in a particularly highenergy wave environment. Due to the bottom profile, which includes a wide mound of concrete blocks with a seaward edge that rises to the Lowest Astronomical Tide level over a large distance, most waves break before reaching the monitored barrier, making the data set representative of depth-limited wave loading. Maximum pressure is consistently found at the sensor position closest to the mean free surface, and statistically, a decrease of maximum pressure with the altitude is observed. Nevertheless, the database also shows a wide variety of vertical profiles of maximum pressure. A detailed analysis of the pressure signal shows that there are two impact classes associated with large pressure values. The first is mostly observed during stormy conditions with relatively slow pressure variations over time and a fairly uniform spatial distribution. The second class exhibits very limited pressure peaks in time and space and is most often observed during moderate sea states and high water levels. The pressure signals for each class agree well with the prediction of the PROVERB impact classification based on breakwater dimensions, water level, and wave parameters. Our dataset also shows the existence of impacts with simultaneous large pressure and rise time, which extends the range of the observed values of the pressure impulse already reported in-situ from 31000 Pa.s to 100000 Pa.s. For strong impacts that show regular upward propagation, the peak pressure propagation velocity was estimated and most values remain below 20 m/s. Finally, we performed a statistical analysis to relate the maximum pressure to a number of variables, including offshore wave parameters, water level, and wind parameters. The multiple linear regression model created confirms the dominant influence of wave height and the negligible influence of the wind on pressure maxima. The other wave parameters are still significant but of secondary importance. Finally, the upper bound of the 99% prediction interval predicts the maximum pressure given a set of wave and water level conditions with a good confidence level which is an encouraging result.",
+		"container-title": "Applied Ocean Research",
+		"DOI": "10.1016/j.apor.2022.103216",
+		"ISSN": "01411187",
+		"journalAbbreviation": "Applied Ocean Research",
+		"language": "en",
+		"page": "103216",
+		"source": "DOI.org (Crossref)",
+		"title": "In-situ measurements of energetic depth-limited wave loading",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0141118722001572",
+		"volume": "125",
+		"author": [
+			{
+				"family": "Poncet",
+				"given": "P.A."
+			},
+			{
+				"family": "Liquet",
+				"given": "B."
+			},
+			{
+				"family": "Larroque",
+				"given": "B."
+			},
+			{
+				"family": "D’Amico",
+				"given": "D."
+			},
+			{
+				"family": "Sous",
+				"given": "D."
+			},
+			{
+				"family": "Abadie",
+				"given": "S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/8KUMJ4F3",
+		"type": "article-journal",
+		"container-title": "Nature",
+		"DOI": "10.1038/nature00967",
+		"ISSN": "0028-0836, 1476-4687",
+		"issue": "6900",
+		"journalAbbreviation": "Nature",
+		"language": "en",
+		"license": "http://www.springer.com/tdm",
+		"page": "839-844",
+		"source": "DOI.org (Crossref)",
+		"title": "Scale dependence of bubble creation mechanisms in breaking waves",
+		"URL": "https://www.nature.com/articles/nature00967",
+		"volume": "418",
+		"author": [
+			{
+				"family": "Deane",
+				"given": "Grant B."
+			},
+			{
+				"family": "Stokes",
+				"given": "M. Dale"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2002",
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/Z68MG5HV",
+		"type": "article-journal",
+		"abstract": "Many offshore and harbour structures may be considered as slender cylindrical structures or are composed of cylindrical slender members. Wave forces on such slender structures are usually calculated by the Morison equation. In this paper, the special case of breaking waves acting on a slender cylindrical pile is examined. The wave load is splitted into a quasi-static and a dynamic (slamming) component. The quasi-static load is reasonably approximated by the Morison equation, whereas the dynamic component is associated with the impact of a mass of water on the cylinder. The time history and the intensity of this impact force are analysed.",
+		"container-title": "Coastal Engineering",
+		"DOI": "10.1016/j.coastaleng.2004.12.008",
+		"ISSN": "03783839",
+		"issue": "5",
+		"journalAbbreviation": "Coastal Engineering",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "435-462",
+		"source": "DOI.org (Crossref)",
+		"title": "Breaking wave impact force on a vertical and inclined slender pile—theoretical and large-scale model investigations",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378383904001735",
+		"volume": "52",
+		"author": [
+			{
+				"family": "Wienke",
+				"given": "J."
+			},
+			{
+				"family": "Oumeraci",
+				"given": "H."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2005",
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/XE4W72V6",
+		"type": "article-journal",
+		"abstract": "Wave spectra derived from synthetic aperture radar (SAR) images acquired by ENVISATs are compared to in situ measurements by seven sensors, deployed in a ﬁeld experiment carried out on the French coast of La Manche (English Channel). The wave spectra inversion scheme is adapted for shallow water from the European Space Agency (ESA)’s operational processing techniques used for level 2 ocean wave products. Under the low to moderate wind speed observed conditions, overall good agreement is found between in situ and SAR observations over a wide range of wave heights and directions, including waves propagating in the radar azimuth direction and incidence angles different from the standard imagette products.",
+		"container-title": "IEEE Journal of Oceanic Engineering",
+		"DOI": "10.1109/JOE.2005.857503",
+		"ISSN": "0364-9059",
+		"issue": "3",
+		"journalAbbreviation": "IEEE J. Oceanic Eng.",
+		"language": "en",
+		"license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+		"page": "526-533",
+		"source": "DOI.org (Crossref)",
+		"title": "Extraction of Coastal Ocean Wave Fields From SAR Images",
+		"URL": "http://ieeexplore.ieee.org/document/1593800/",
+		"volume": "30",
+		"author": [
+			{
+				"family": "Collard",
+				"given": "F."
+			},
+			{
+				"family": "Ardhuin",
+				"given": "F."
+			},
+			{
+				"family": "Chapron",
+				"given": "B."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2005",
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/KE2X45IY",
+		"type": "article-journal",
+		"abstract": "The variability of annual maximum and annual mean signiﬁcant wave height (SWH) and wave period in the Central Arabian Sea is studied using satellite altimeter data from 1996 to 2012 at a deep water (water depth 3500 m) buoy location (15.51N, 69.281E). Altimeter wave heights are validated with in-situ measurements and are intercompared. Extreme tropical storm/cyclone events that affect the wave conditions are studied using Joint Typhoon Warning Centre best-track data. The study shows a positive trend of 0.63 cm yr 1 in the annual mean SWH. In contrast, a negative trend of 2.66 cm yr 1 is found for the annual maximum SWH due to the decreasing trend of extreme tropical cyclone events. The annual mean and maximum wave period shows a decrease of 0.005 s yr 1 and 0.011 s yr 1, respectively.",
+		"container-title": "Ocean Engineering",
+		"DOI": "10.1016/j.oceaneng.2015.08.024",
+		"ISSN": "00298018",
+		"journalAbbreviation": "Ocean Engineering",
+		"language": "en",
+		"page": "416-425",
+		"source": "DOI.org (Crossref)",
+		"title": "Trends of wave height and period in the Central Arabian Sea from 1996 to 2012: A study based on satellite altimeter data",
+		"title-short": "Trends of wave height and period in the Central Arabian Sea from 1996 to 2012",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0029801815004126",
+		"volume": "108",
+		"author": [
+			{
+				"family": "Hithin",
+				"given": "N.K."
+			},
+			{
+				"family": "Kumar",
+				"given": "V. Sanil"
+			},
+			{
+				"family": "Shanas",
+				"given": "P.R."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2015",
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/I8E74U39",
+		"type": "article-journal",
+		"abstract": "The directional spectrum of a fully arisen ∼3 m sea as measured by an experimental airborne radar, the NASA\n              K\n              u\n              ‐band radar ocean wave spectrometer (ROWS), is compared to reference pitch‐roll buoy data and to the classical SWOP (stereo wave observation project) spectrum for fully developed conditions. The ROWS spectrum, inferred indirectly from backscattered power measurements at 5‐km altitude, is shown to be in excellent agreement with the buoy spectrum. Specifically, excellent agreement is found between the two nondirectional height spectra, and mean wave directions and directional spreads as functions of frequency. This agreement is found despite certain discrepancies between the radar and buoy angular harmonics which are believed to be due to buoy instrumental effects. A comparison of the ROWS and SWOP spectra shows the two spectra to be very similar, in detailed shape as well as in terms of the gross spreading characteristics. Both spectra are seen to exhibit bimodal structures which accord with the Phillips' resonance mechanism. This observation is thus seen to support Phillips' contention that the SWOP modes were indeed resonance modes, not statistical artifacts.",
+		"container-title": "Journal of Geophysical Research: Oceans",
+		"DOI": "10.1029/JC090iC01p01005",
+		"ISSN": "0148-0227",
+		"issue": "C1",
+		"journalAbbreviation": "J. Geophys. Res.",
+		"language": "en",
+		"license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+		"page": "1005-1018",
+		"source": "DOI.org (Crossref)",
+		"title": "A comparison of in situ and airborne radar observations of ocean wave directionality",
+		"URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JC090iC01p01005",
+		"volume": "90",
+		"author": [
+			{
+				"family": "Jackson",
+				"given": "Frederick C."
+			},
+			{
+				"family": "Walton",
+				"given": "W. Travis"
+			},
+			{
+				"family": "Peng",
+				"given": "Chich Y."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1985",
+					1,
+					20
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/CRYQVQYI",
+		"type": "webpage",
+		"abstract": "Sebastian Steudtner made history by riding the largest wave (unlimited) - male in Portugal.",
+		"container-title": "Guinness World Records",
+		"language": "en",
+		"title": "Sebastian Steudtner surfs giant wave and smashes world record",
+		"URL": "https://www.guinnessworldrecords.com/news/2022/5/sebastian-steudtner-surfs-giant-wave-and-smashes-world-record-705874.html",
+		"author": [
+			{
+				"family": "Guinness World Records",
+				"given": ""
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					15
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					5,
+					25
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/17143794/items/T2YAQUV2",
+		"type": "article-journal",
+		"abstract": "Waves and wave breaking are important to many deep and shallow water processes. We describe the wavedrifter, an in situ water-following inertial measurement unit (IMU)-based drifter that measures wave steepening and overturning kinematics, and the subsequent transition to turbulence. The wavedrifter has 5 cm diameter, 77 g mass, and 0.84 saltwater specific gravity. GPS provides time synchronization. MATLAB’s Attitude, Heading, Reference System (AHRS) library provides wavedrifter orientation. Laboratory experiments quantify the wavedrifter vertical oscillation mode, water following properties, and ability to reproduce wave spectra for small, f ¼ 1:5 Hz waves. The wavedrifter observed wave overturning and the transition to turbulence at the Surf Ranch wave basin. Synchronized video observations provide context. The upper-back of the overturn had large (� 4g) accelerations and 14g acceleration magnitude occurs with the impact of the overturning jet. Trajectories reveal the Lagrangian structure of the overturn and subsurface vortex. Although it has limitations, the wavedrifter is a powerful in situ tool to probe wave processes.",
+		"container-title": "Coastal Engineering Journal",
+		"DOI": "10.1080/21664250.2023.2238949",
+		"ISSN": "2166-4250, 1793-6292",
+		"issue": "1",
+		"journalAbbreviation": "Coastal Engineering Journal",
+		"language": "en",
+		"page": "44-57",
+		"source": "DOI.org (Crossref)",
+		"title": "The wavedrifter: a low-cost IMU-based Lagrangian drifter to observe steepening and overturning of surface gravity waves and the transition to turbulence",
+		"title-short": "The wavedrifter",
+		"URL": "https://www.tandfonline.com/doi/full/10.1080/21664250.2023.2238949",
+		"volume": "66",
+		"author": [
+			{
+				"family": "Feddersen",
+				"given": "F."
+			},
+			{
+				"family": "Amador",
+				"given": "Andre"
+			},
+			{
+				"family": "Pick",
+				"given": "Kanoa"
+			},
+			{
+				"family": "Vizuet",
+				"given": "A."
+			},
+			{
+				"family": "Quinn",
+				"given": "Kaden"
+			},
+			{
+				"family": "Wolfinger",
+				"given": "Eric"
+			},
+			{
+				"family": "MacMahan",
+				"given": "J. H."
+			},
+			{
+				"family": "Fincham",
+				"given": "Adam"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					23
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					1,
+					2
+				]
+			]
+		}
+	}
+]

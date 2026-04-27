@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Referências da Pesquisa</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 40px;
+      background-color: #f5f5f5;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    .ref {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .title {
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .authors {
+      margin-top: 5px;
+      color: #333;
+    }
+
+    .journal {
+      font-style: italic;
+      color: #555;
+    }
+
+    .doi a {
+      color: blue;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Referências</h1>
+
+<input type="text" id="search" placeholder="Buscar por autor, título ou tema (ex: stereo, UAV, breaking waves)...">
+
+<div id="refs">Carregando referências...</div>
+
+<script>
+window.onload = function() {
+
+  let allData = [];
+
+  fetch('bibliografia_tubo.json')
+    .then(response => response.json())
+    .then(data => {
+
+      // ❌ REMOVE itens sem autor
+      data = data.filter(item => item.author && item.author.length > 0);
+
+      // 🔽 ORDENAÇÃO (autor → ano)
+      data.sort((a, b) => {
+
+        const autorA = a.author?.[0]?.family?.toLowerCase() || "";
+        const autorB = b.author?.[0]?.family?.toLowerCase() || "";
+
+        const anoA = a.issued?.["date-parts"]?.[0]?.[0] || 0;
+        const anoB = b.issued?.["date-parts"]?.[0]?.[0] || 0;
+
+        if (autorA < autorB) return -1;
+        if (autorA > autorB) return 1;
+
+        return anoA - anoB;
+      });
+
+      allData = data;
+      render(data);
+    })
+    .catch(error => {
+      document.getElementById("refs").innerHTML = "Erro ao carregar referências.";
+      console.error(error);
+    });
+
+  function render(data) {
+    let html = "";
+
+    data.forEach(item => {
+
+      const titulo = item.title || "Sem título";
+      const ano = item.issued?.["date-parts"]?.[0]?.[0] || "s/d";
+
+      const autores = item.author
+        ? item.author.map(a => a.family).join(", ")
+        : "";
+
+      const journal = item["container-title"] || "";
+
+      const doi = item.DOI
+        ? `<div class="doi"><a href="https://doi.org/${item.DOI}" target="_blank">https://doi.org/${item.DOI}</a></div>`
+        : "";
+
+      html += `
+        <div class="ref">
+          <div class="title">${titulo}</div>
+          <div class="authors">${autores} (${ano})</div>
+          <div class="journal">${journal}</div>
+          ${doi}
+        </div>
+      `;
+    });
+
+    document.getElementById("refs").innerHTML = html;
+  }
+
+  // 🔍 BUSCA EM TEMPO REAL
+  document.getElementById("search").addEventListener("input", function() {
+
+    const termo = this.value.toLowerCase();
+
+    const filtrado = allData.filter(item => {
+
+      const titulo = item.title?.toLowerCase() || "";
+      const autores = item.author
+        ? item.author.map(a => a.family.toLowerCase()).join(" ")
+        : "";
+      const abstract = item.abstract?.toLowerCase() || "";
+
+      return titulo.includes(termo) ||
+             autores.includes(termo) ||
+             abstract.includes(termo);
+    });
+
+    render(filtrado);
+  });
+
+};
+</script>
+
+</body>
+</html>
